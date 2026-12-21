@@ -1,0 +1,12 @@
+{
+  "ID": "7bd31446-08a4-4d53-b7d4-fc6199d5110c",
+  "ActionKeyword": "crypto",
+  "Name": "web3coverage crypto",
+  "Description": "Crypto prices and news from web3coverage. Type crypto btc for a price or crypto news for headlines.",
+  "Author": "web3coverage",
+  "Version": "1.0.0",
+  "Language": "python",
+  "Website": "https://web3coverage.com/?utm_source=flowlauncher&utm_medium=addon",
+  "IcoPath": "images\\icon.png",
+  "ExecuteFileName": "main.py"
+}
